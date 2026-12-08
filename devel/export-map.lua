@@ -235,7 +235,7 @@ end
 
 
 local function export_fortress_map(options)
-    local fortress_name = dfhack.TranslateName(
+    local fortress_name = dfhack.translation.translateName(
         df.global.world.world_data.active_site[0].name
     )
     local export_path = "map-exports/" .. fortress_name
